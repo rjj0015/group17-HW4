@@ -25,15 +25,10 @@ int main(int arhc, char *argv[])
 {
 	int numPlayers;
 	//Catches invalid input 
-	try{
-		if (arhc< 2){
-			throw 1;
-		}
+	if (arhc < 2){
+		throw std::invalid_argument("Invalid input");
+
 	}
-	catch(int e){
-		cout<< "Must pass in an argument" << e;
-	}
-	
 	numPlayers= stoi(argv[1]);
 
 	
