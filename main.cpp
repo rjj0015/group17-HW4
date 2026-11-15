@@ -24,18 +24,20 @@ int current_game_total(Bowling_Frame * first_frame)
 int main(int arhc, char *argv[])
 {
 	int numPlayers;
+	//Catches invalid input 
+	try{
+		if (arhc == 1){
+			throw "Must pass in an argument";
+		}
+	}
+	catch(int e){
+		cout<< " "<< e;
+	}
 	
+
 	numPlayers= stoi(argv[1]);
 
-	//still need to do
-	//**accept argument from main call
-	//Check the inputs for wrong arguments
-
-	//**initalize argument into numPlayers
 	
-
-
-	//finished part of main is below
 	// Creates a dynamic array of numPlayers pointers, all initialized to nullptr
 	std::vector<Bowling_Frame*> playerFramePointers(numPlayers, nullptr);
 	
