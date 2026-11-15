@@ -28,10 +28,9 @@ int main(int arhc, char *argv[])
 	try{
 		if (arhc == 1){
 			throw 1;
-		}
-		
-		if(argv[1] == nullptr){
-			throw -1;
+			if(argv[1] == nullptr){
+				throw -1;
+			}
 		}
 	}
 	catch(int e){
