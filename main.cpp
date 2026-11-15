@@ -21,11 +21,15 @@ int current_game_total(Bowling_Frame * first_frame)
 	return game_total;	
 }
 
-int main()
+int main(int arhc, char *argv[])
 {
 	int numPlayers;
+	
+	numPlayers= stoi(argv[1]);
+
 	//still need to do
 	//**accept argument from main call
+	//Check the inputs for wrong arguments
 
 	//**initalize argument into numPlayers
 	
