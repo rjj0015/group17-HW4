@@ -29,10 +29,15 @@ int main(int arhc, char *argv[])
 		if (arhc == 1){
 			throw 1;
 		}
+		
+		if(argv[1] == nullptr){
+			throw -1;
+		}
 	}
 	catch(int e){
-		cout<< "Must pass in an argument" << endl;
+		cout<< "Must pass in an argument" << e;
 	}
+	
 	numPlayers= stoi(argv[1]);
 
 	
