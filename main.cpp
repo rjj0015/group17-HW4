@@ -27,14 +27,12 @@ int main(int arhc, char *argv[])
 	//Catches invalid input 
 	try{
 		if (arhc == 1){
-			throw "Must pass in an argument";
+			throw 1;
 		}
 	}
-	catch(const char* e){
-		cout<< " "<< e;
+	catch(int e){
+		cout<< "Must pass in an argument" << endl;
 	}
-	
-
 	numPlayers= stoi(argv[1]);
 
 	
