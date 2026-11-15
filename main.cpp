@@ -31,7 +31,7 @@ int main(int arhc, char *argv[])
 		}
 	}
 	catch(int e){
-		cout<< "Must pass in an argument" << e;
+		cout<< "Must pass in an argument" << ;
 		return 0;
 	}
 	
