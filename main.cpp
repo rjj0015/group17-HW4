@@ -32,7 +32,7 @@ int main(int arhc, char *argv[])
 	}
 	catch(int e){
 		cout<< "Must pass in an argument" << e;
-		return 1;
+		return 0;
 	}
 	
 	numPlayers= stoi(argv[1]);
