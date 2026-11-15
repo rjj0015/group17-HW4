@@ -26,7 +26,7 @@ int main(int arhc, char *argv[])
 	int numPlayers;
 	//Catches invalid input 
 	try{
-		if (argv < 2){
+		if (argc< 2){
 			throw 1;
 		}
 	}
