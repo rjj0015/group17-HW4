@@ -30,7 +30,7 @@ int main(int arhc, char *argv[])
 			throw "Must pass in an argument";
 		}
 	}
-	catch(int e){
+	catch(const char* e){
 		cout<< " "<< e;
 	}
 	
